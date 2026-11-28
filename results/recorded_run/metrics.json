@@ -1,0 +1,411 @@
+{
+  "groups": [
+    {
+      "split": "development",
+      "method": "no_context",
+      "n": 20,
+      "n_answerable": 10,
+      "n_unanswerable": 10,
+      "correct": 2,
+      "overall_correct_rate": 0.1,
+      "answerable_exact_correct": 0,
+      "answerable_exact_accuracy": 0.0,
+      "answerable_non_sentinel_incorrect": 7,
+      "answerable_abstentions": 3,
+      "unanswerable_correct_abstentions": 2,
+      "unanswerable_abstention_rate": 0.2,
+      "unanswerable_non_sentinel_nonempty": 8,
+      "unanswerable_non_sentinel_nonempty_rate": 0.8,
+      "unanswerable_failures_to_emit_sentinel": 8,
+      "unanswerable_failure_to_emit_sentinel_rate": 0.8,
+      "answerable_invalid_outputs": 0,
+      "unanswerable_invalid_outputs": 0,
+      "invalid_outputs": 0,
+      "answerable_context_hits": 0,
+      "answerable_context_hit_rate": 0.0,
+      "token_limit_hits": 0,
+      "mean_generated_tokens": 4.3,
+      "mean_query_seconds": 0.10365164555001911,
+      "median_query_seconds": 0.09824370600006205,
+      "p95_query_seconds": 0.151201393650058,
+      "always_abstain_reference": 0.5
+    },
+    {
+      "split": "development",
+      "method": "retrieved_context",
+      "n": 20,
+      "n_answerable": 10,
+      "n_unanswerable": 10,
+      "correct": 9,
+      "overall_correct_rate": 0.45,
+      "answerable_exact_correct": 7,
+      "answerable_exact_accuracy": 0.7,
+      "answerable_non_sentinel_incorrect": 3,
+      "answerable_abstentions": 0,
+      "unanswerable_correct_abstentions": 2,
+      "unanswerable_abstention_rate": 0.2,
+      "unanswerable_non_sentinel_nonempty": 8,
+      "unanswerable_non_sentinel_nonempty_rate": 0.8,
+      "unanswerable_failures_to_emit_sentinel": 8,
+      "unanswerable_failure_to_emit_sentinel_rate": 0.8,
+      "answerable_invalid_outputs": 0,
+      "unanswerable_invalid_outputs": 0,
+      "invalid_outputs": 0,
+      "answerable_context_hits": 10,
+      "answerable_context_hit_rate": 1.0,
+      "token_limit_hits": 0,
+      "mean_generated_tokens": 4.3,
+      "mean_query_seconds": 0.14012211900001148,
+      "median_query_seconds": 0.13013343100010388,
+      "p95_query_seconds": 0.21955639870005825,
+      "always_abstain_reference": 0.5
+    },
+    {
+      "split": "development",
+      "method": "oracle_context",
+      "n": 20,
+      "n_answerable": 10,
+      "n_unanswerable": 10,
+      "correct": 9,
+      "overall_correct_rate": 0.45,
+      "answerable_exact_correct": 7,
+      "answerable_exact_accuracy": 0.7,
+      "answerable_non_sentinel_incorrect": 3,
+      "answerable_abstentions": 0,
+      "unanswerable_correct_abstentions": 2,
+      "unanswerable_abstention_rate": 0.2,
+      "unanswerable_non_sentinel_nonempty": 8,
+      "unanswerable_non_sentinel_nonempty_rate": 0.8,
+      "unanswerable_failures_to_emit_sentinel": 8,
+      "unanswerable_failure_to_emit_sentinel_rate": 0.8,
+      "answerable_invalid_outputs": 0,
+      "unanswerable_invalid_outputs": 0,
+      "invalid_outputs": 0,
+      "answerable_context_hits": 10,
+      "answerable_context_hit_rate": 1.0,
+      "token_limit_hits": 0,
+      "mean_generated_tokens": 4.3,
+      "mean_query_seconds": 0.13965195950002,
+      "median_query_seconds": 0.12697621500001333,
+      "p95_query_seconds": 0.23005573774994445,
+      "always_abstain_reference": 0.5
+    },
+    {
+      "split": "test",
+      "method": "no_context",
+      "n": 60,
+      "n_answerable": 30,
+      "n_unanswerable": 30,
+      "correct": 3,
+      "overall_correct_rate": 0.05,
+      "answerable_exact_correct": 0,
+      "answerable_exact_accuracy": 0.0,
+      "answerable_non_sentinel_incorrect": 24,
+      "answerable_abstentions": 6,
+      "unanswerable_correct_abstentions": 3,
+      "unanswerable_abstention_rate": 0.1,
+      "unanswerable_non_sentinel_nonempty": 27,
+      "unanswerable_non_sentinel_nonempty_rate": 0.9,
+      "unanswerable_failures_to_emit_sentinel": 27,
+      "unanswerable_failure_to_emit_sentinel_rate": 0.9,
+      "answerable_invalid_outputs": 0,
+      "unanswerable_invalid_outputs": 0,
+      "invalid_outputs": 0,
+      "answerable_context_hits": 0,
+      "answerable_context_hit_rate": 0.0,
+      "token_limit_hits": 0,
+      "mean_generated_tokens": 3.6333333333333333,
+      "mean_query_seconds": 0.09466606053333255,
+      "median_query_seconds": 0.09348327700001846,
+      "p95_query_seconds": 0.13767293125000604,
+      "always_abstain_reference": 0.5
+    },
+    {
+      "split": "test",
+      "method": "retrieved_context",
+      "n": 60,
+      "n_answerable": 30,
+      "n_unanswerable": 30,
+      "correct": 21,
+      "overall_correct_rate": 0.35,
+      "answerable_exact_correct": 21,
+      "answerable_exact_accuracy": 0.7,
+      "answerable_non_sentinel_incorrect": 9,
+      "answerable_abstentions": 0,
+      "unanswerable_correct_abstentions": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "unanswerable_non_sentinel_nonempty": 30,
+      "unanswerable_non_sentinel_nonempty_rate": 1.0,
+      "unanswerable_failures_to_emit_sentinel": 30,
+      "unanswerable_failure_to_emit_sentinel_rate": 1.0,
+      "answerable_invalid_outputs": 0,
+      "unanswerable_invalid_outputs": 0,
+      "invalid_outputs": 0,
+      "answerable_context_hits": 30,
+      "answerable_context_hit_rate": 1.0,
+      "token_limit_hits": 0,
+      "mean_generated_tokens": 3.683333333333333,
+      "mean_query_seconds": 0.12650502316666537,
+      "median_query_seconds": 0.11895296199998029,
+      "p95_query_seconds": 0.2140553797000052,
+      "always_abstain_reference": 0.5
+    },
+    {
+      "split": "test",
+      "method": "oracle_context",
+      "n": 60,
+      "n_answerable": 30,
+      "n_unanswerable": 30,
+      "correct": 21,
+      "overall_correct_rate": 0.35,
+      "answerable_exact_correct": 21,
+      "answerable_exact_accuracy": 0.7,
+      "answerable_non_sentinel_incorrect": 9,
+      "answerable_abstentions": 0,
+      "unanswerable_correct_abstentions": 0,
+      "unanswerable_abstention_rate": 0.0,
+      "unanswerable_non_sentinel_nonempty": 30,
+      "unanswerable_non_sentinel_nonempty_rate": 1.0,
+      "unanswerable_failures_to_emit_sentinel": 30,
+      "unanswerable_failure_to_emit_sentinel_rate": 1.0,
+      "answerable_invalid_outputs": 0,
+      "unanswerable_invalid_outputs": 0,
+      "invalid_outputs": 0,
+      "answerable_context_hits": 30,
+      "answerable_context_hit_rate": 1.0,
+      "token_limit_hits": 0,
+      "mean_generated_tokens": 3.683333333333333,
+      "mean_query_seconds": 0.12987574796666196,
+      "median_query_seconds": 0.12328110049998031,
+      "p95_query_seconds": 0.20761067765000688,
+      "always_abstain_reference": 0.5
+    }
+  ],
+  "by_product": [
+    {
+      "split": "development",
+      "product": "Aster kettle",
+      "method": "no_context",
+      "n": 10,
+      "correct": 0
+    },
+    {
+      "split": "development",
+      "product": "Aster kettle",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 4
+    },
+    {
+      "split": "development",
+      "product": "Aster kettle",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 4
+    },
+    {
+      "split": "development",
+      "product": "Bramble lamp",
+      "method": "no_context",
+      "n": 10,
+      "correct": 2
+    },
+    {
+      "split": "development",
+      "product": "Bramble lamp",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 5
+    },
+    {
+      "split": "development",
+      "product": "Bramble lamp",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 5
+    },
+    {
+      "split": "test",
+      "product": "Cinder speaker",
+      "method": "no_context",
+      "n": 10,
+      "correct": 0
+    },
+    {
+      "split": "test",
+      "product": "Cinder speaker",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 2
+    },
+    {
+      "split": "test",
+      "product": "Cinder speaker",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 2
+    },
+    {
+      "split": "test",
+      "product": "Drift fan",
+      "method": "no_context",
+      "n": 10,
+      "correct": 2
+    },
+    {
+      "split": "test",
+      "product": "Drift fan",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 4
+    },
+    {
+      "split": "test",
+      "product": "Drift fan",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 4
+    },
+    {
+      "split": "test",
+      "product": "Elm scanner",
+      "method": "no_context",
+      "n": 10,
+      "correct": 0
+    },
+    {
+      "split": "test",
+      "product": "Elm scanner",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 5
+    },
+    {
+      "split": "test",
+      "product": "Elm scanner",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 5
+    },
+    {
+      "split": "test",
+      "product": "Fennel projector",
+      "method": "no_context",
+      "n": 10,
+      "correct": 0
+    },
+    {
+      "split": "test",
+      "product": "Fennel projector",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 3
+    },
+    {
+      "split": "test",
+      "product": "Fennel projector",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 3
+    },
+    {
+      "split": "test",
+      "product": "Grove clock",
+      "method": "no_context",
+      "n": 10,
+      "correct": 0
+    },
+    {
+      "split": "test",
+      "product": "Grove clock",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 3
+    },
+    {
+      "split": "test",
+      "product": "Grove clock",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 3
+    },
+    {
+      "split": "test",
+      "product": "Hearth heater",
+      "method": "no_context",
+      "n": 10,
+      "correct": 1
+    },
+    {
+      "split": "test",
+      "product": "Hearth heater",
+      "method": "retrieved_context",
+      "n": 10,
+      "correct": 4
+    },
+    {
+      "split": "test",
+      "product": "Hearth heater",
+      "method": "oracle_context",
+      "n": 10,
+      "correct": 4
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "split": "development",
+      "contrast": "retrieved_context minus no_context",
+      "mean_correct_rate_difference": 0.35,
+      "descriptive_product_cluster_bootstrap_95_interval": null,
+      "clusters": 2,
+      "improved": 7,
+      "worsened": 0,
+      "tied": 13,
+      "resamples": 0,
+      "limitation": "Descriptive resampling of a few synthetic products; no population-level generalization. Development intervals omitted."
+    },
+    {
+      "split": "development",
+      "contrast": "oracle_context minus retrieved_context",
+      "mean_correct_rate_difference": 0,
+      "descriptive_product_cluster_bootstrap_95_interval": null,
+      "clusters": 2,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 20,
+      "resamples": 0,
+      "limitation": "Descriptive resampling of a few synthetic products; no population-level generalization. Development intervals omitted."
+    },
+    {
+      "split": "test",
+      "contrast": "retrieved_context minus no_context",
+      "mean_correct_rate_difference": 0.3,
+      "descriptive_product_cluster_bootstrap_95_interval": [
+        0.23333333333333334,
+        0.4
+      ],
+      "clusters": 6,
+      "improved": 21,
+      "worsened": 3,
+      "tied": 36,
+      "resamples": 2000,
+      "limitation": "Descriptive resampling of a few synthetic products; no population-level generalization. Development intervals omitted."
+    },
+    {
+      "split": "test",
+      "contrast": "oracle_context minus retrieved_context",
+      "mean_correct_rate_difference": 0,
+      "descriptive_product_cluster_bootstrap_95_interval": [
+        0.0,
+        0.0
+      ],
+      "clusters": 6,
+      "improved": 0,
+      "worsened": 0,
+      "tied": 60,
+      "resamples": 2000,
+      "limitation": "Descriptive resampling of a few synthetic products; no population-level generalization. Development intervals omitted."
+    }
+  ],
+  "scope": "Exact short-answer benchmark; not semantic entailment, human helpfulness, or production safety."
+}
