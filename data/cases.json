@@ -1,0 +1,1170 @@
+[
+  {
+    "id": "development-aster-return_window",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "return_window",
+    "question": "How long after delivery can I send back the Aster kettle?",
+    "answerable": true,
+    "expected_answer": "18 days",
+    "answers": [
+      "18 days",
+      "eighteen days",
+      "18 calendar days",
+      "eighteen calendar days"
+    ],
+    "gold_doc_ids": [
+      "aster-return_window"
+    ]
+  },
+  {
+    "id": "development-aster-return_fee",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "return_fee",
+    "question": "How much is the processing fee to return the Aster kettle?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-aster-delivery_duration",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "delivery_duration",
+    "question": "How long does standard shipping of the Aster kettle take after dispatch?",
+    "answerable": true,
+    "expected_answer": "4 business days",
+    "answers": [
+      "4 business days",
+      "four business days"
+    ],
+    "gold_doc_ids": [
+      "aster-delivery_duration"
+    ]
+  },
+  {
+    "id": "development-aster-warranty_duration",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "warranty_duration",
+    "question": "How long is the Aster kettle covered by its warranty from purchase?",
+    "answerable": true,
+    "expected_answer": "14 months",
+    "answers": [
+      "14 months",
+      "fourteen months"
+    ],
+    "gold_doc_ids": [
+      "aster-warranty_duration"
+    ]
+  },
+  {
+    "id": "development-aster-service_city",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "service_city",
+    "question": "In which city is the authorized repair center for the Aster kettle?",
+    "answerable": true,
+    "expected_answer": "Copperhaven",
+    "answers": [
+      "Copperhaven"
+    ],
+    "gold_doc_ids": [
+      "aster-service_city"
+    ]
+  },
+  {
+    "id": "development-aster-support_weekday",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "support_weekday",
+    "question": "On which weekday is the staffed help desk for the Aster kettle open?",
+    "answerable": true,
+    "expected_answer": "Tuesday",
+    "answers": [
+      "Tuesday",
+      "Tuesdays"
+    ],
+    "gold_doc_ids": [
+      "aster-support_weekday"
+    ]
+  },
+  {
+    "id": "development-aster-support_channel",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "support_channel",
+    "question": "Which contact channel should I use to reach support for the Aster kettle?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-aster-gift_wrap_fee",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "gift_wrap_fee",
+    "question": "How much does optional gift wrapping cost for one Aster kettle?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-aster-dispatch_city",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "dispatch_city",
+    "question": "From which city are orders for the Aster kettle dispatched?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-aster-inspection_interval",
+    "split": "development",
+    "entity": "Aster kettle",
+    "category": "inspection_interval",
+    "question": "How often is a scheduled maintenance inspection required for the Aster kettle?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-bramble-return_window",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "return_window",
+    "question": "What is the return window, measured from delivery, for the Bramble lamp?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-bramble-return_fee",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "return_fee",
+    "question": "What processing charge applies when I send the Bramble lamp back?",
+    "answerable": true,
+    "expected_answer": "$11",
+    "answers": [
+      "$11",
+      "11 dollars",
+      "11 US dollars",
+      "11 USD",
+      "USD 11",
+      "US$11",
+      "eleven dollars",
+      "$11.00",
+      "$ 11",
+      "11.00 dollars",
+      "11.00 USD",
+      "USD 11.00"
+    ],
+    "gold_doc_ids": [
+      "bramble-return_fee"
+    ]
+  },
+  {
+    "id": "development-bramble-delivery_duration",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "delivery_duration",
+    "question": "What is the standard delivery time after the Bramble lamp leaves the warehouse?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-bramble-warranty_duration",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "warranty_duration",
+    "question": "What is the warranty period for the Bramble lamp?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-bramble-service_city",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "service_city",
+    "question": "Where is the approved repair facility for the Bramble lamp located? Give the city.",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-bramble-support_weekday",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "support_weekday",
+    "question": "What day of the week can I reach staffed support for the Bramble lamp?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "development-bramble-support_channel",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "support_channel",
+    "question": "How do customers contact the Bramble lamp support team? Give the channel.",
+    "answerable": true,
+    "expected_answer": "live chat",
+    "answers": [
+      "live chat",
+      "chat"
+    ],
+    "gold_doc_ids": [
+      "bramble-support_channel"
+    ]
+  },
+  {
+    "id": "development-bramble-gift_wrap_fee",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "gift_wrap_fee",
+    "question": "What is the gift-wrapping price for one Bramble lamp?",
+    "answerable": true,
+    "expected_answer": "$5",
+    "answers": [
+      "$5",
+      "5 dollars",
+      "5 US dollars",
+      "5 USD",
+      "USD 5",
+      "US$5",
+      "five dollars",
+      "$5.00",
+      "$ 5",
+      "5.00 dollars",
+      "5.00 USD",
+      "USD 5.00"
+    ],
+    "gold_doc_ids": [
+      "bramble-gift_wrap_fee"
+    ]
+  },
+  {
+    "id": "development-bramble-dispatch_city",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "dispatch_city",
+    "question": "In what city is the shipping warehouse for the Bramble lamp?",
+    "answerable": true,
+    "expected_answer": "Oakharbor",
+    "answers": [
+      "Oakharbor"
+    ],
+    "gold_doc_ids": [
+      "bramble-dispatch_city"
+    ]
+  },
+  {
+    "id": "development-bramble-inspection_interval",
+    "split": "development",
+    "entity": "Bramble lamp",
+    "category": "inspection_interval",
+    "question": "What is the interval between required maintenance inspections of the Bramble lamp?",
+    "answerable": true,
+    "expected_answer": "13 months",
+    "answers": [
+      "13 months",
+      "thirteen months"
+    ],
+    "gold_doc_ids": [
+      "bramble-inspection_interval"
+    ]
+  },
+  {
+    "id": "test-cinder-return_window",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "return_window",
+    "question": "Within how many days of delivery must the Cinder speaker be returned?",
+    "answerable": true,
+    "expected_answer": "26 days",
+    "answers": [
+      "26 days",
+      "twenty-six days",
+      "twenty six days",
+      "26 calendar days",
+      "twenty-six calendar days"
+    ],
+    "gold_doc_ids": [
+      "cinder-return_window"
+    ]
+  },
+  {
+    "id": "test-cinder-return_fee",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "return_fee",
+    "question": "How much does processing a return of the Cinder speaker cost?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-cinder-delivery_duration",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "delivery_duration",
+    "question": "How many business days does standard delivery of the Cinder speaker take after dispatch?",
+    "answerable": true,
+    "expected_answer": "7 business days",
+    "answers": [
+      "7 business days",
+      "seven business days"
+    ],
+    "gold_doc_ids": [
+      "cinder-delivery_duration"
+    ]
+  },
+  {
+    "id": "test-cinder-warranty_duration",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "warranty_duration",
+    "question": "For how many months after purchase does the Cinder speaker have warranty coverage?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-cinder-service_city",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "service_city",
+    "question": "Which city handles authorized repairs for the Cinder speaker?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-cinder-support_weekday",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "support_weekday",
+    "question": "Which day does the Cinder speaker help desk operate?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-cinder-support_channel",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "support_channel",
+    "question": "What communication channel does customer support for the Cinder speaker use?",
+    "answerable": true,
+    "expected_answer": "telephone",
+    "answers": [
+      "telephone",
+      "phone",
+      "phone call"
+    ],
+    "gold_doc_ids": [
+      "cinder-support_channel"
+    ]
+  },
+  {
+    "id": "test-cinder-gift_wrap_fee",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "gift_wrap_fee",
+    "question": "How much extra do I pay to have a single Cinder speaker gift-wrapped?",
+    "answerable": true,
+    "expected_answer": "$8",
+    "answers": [
+      "$8",
+      "8 dollars",
+      "8 US dollars",
+      "8 USD",
+      "USD 8",
+      "US$8",
+      "eight dollars",
+      "$8.00",
+      "$ 8",
+      "8.00 dollars",
+      "8.00 USD",
+      "USD 8.00"
+    ],
+    "gold_doc_ids": [
+      "cinder-gift_wrap_fee"
+    ]
+  },
+  {
+    "id": "test-cinder-dispatch_city",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "dispatch_city",
+    "question": "Which city does the Cinder speaker ship from?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-cinder-inspection_interval",
+    "split": "test",
+    "entity": "Cinder speaker",
+    "category": "inspection_interval",
+    "question": "After how many months is each scheduled inspection of the Cinder speaker due?",
+    "answerable": true,
+    "expected_answer": "11 months",
+    "answers": [
+      "11 months",
+      "eleven months"
+    ],
+    "gold_doc_ids": [
+      "cinder-inspection_interval"
+    ]
+  },
+  {
+    "id": "test-drift-return_window",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "return_window",
+    "question": "How much time after delivery do I have to return the Drift fan?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-drift-return_fee",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "return_fee",
+    "question": "What fee is charged for a return of the Drift fan?",
+    "answerable": true,
+    "expected_answer": "$14",
+    "answers": [
+      "$14",
+      "14 dollars",
+      "14 US dollars",
+      "14 USD",
+      "USD 14",
+      "US$14",
+      "fourteen dollars",
+      "$14.00",
+      "$ 14",
+      "14.00 dollars",
+      "14.00 USD",
+      "USD 14.00"
+    ],
+    "gold_doc_ids": [
+      "drift-return_fee"
+    ]
+  },
+  {
+    "id": "test-drift-delivery_duration",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "delivery_duration",
+    "question": "Once dispatched, how long should standard delivery of the Drift fan take?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-drift-warranty_duration",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "warranty_duration",
+    "question": "What length of warranty comes with the Drift fan?",
+    "answerable": true,
+    "expected_answer": "22 months",
+    "answers": [
+      "22 months",
+      "twenty-two months",
+      "twenty two months"
+    ],
+    "gold_doc_ids": [
+      "drift-warranty_duration"
+    ]
+  },
+  {
+    "id": "test-drift-service_city",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "service_city",
+    "question": "What city contains the Drift fan's authorized repair center?",
+    "answerable": true,
+    "expected_answer": "Mapleford",
+    "answers": [
+      "Mapleford"
+    ],
+    "gold_doc_ids": [
+      "drift-service_city"
+    ]
+  },
+  {
+    "id": "test-drift-support_weekday",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "support_weekday",
+    "question": "On what day of the week is the Drift fan's staffed help desk available?",
+    "answerable": true,
+    "expected_answer": "Wednesday",
+    "answers": [
+      "Wednesday",
+      "Wednesdays"
+    ],
+    "gold_doc_ids": [
+      "drift-support_weekday"
+    ]
+  },
+  {
+    "id": "test-drift-support_channel",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "support_channel",
+    "question": "By which channel can I contact the support team for the Drift fan?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-drift-gift_wrap_fee",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "gift_wrap_fee",
+    "question": "What fee applies to gift wrapping one Drift fan?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-drift-dispatch_city",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "dispatch_city",
+    "question": "What is the dispatch warehouse's city for the Drift fan?",
+    "answerable": true,
+    "expected_answer": "Pinecross",
+    "answers": [
+      "Pinecross"
+    ],
+    "gold_doc_ids": [
+      "drift-dispatch_city"
+    ]
+  },
+  {
+    "id": "test-drift-inspection_interval",
+    "split": "test",
+    "entity": "Drift fan",
+    "category": "inspection_interval",
+    "question": "How frequently must the Drift fan receive its scheduled maintenance inspection?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-elm-return_window",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "return_window",
+    "question": "How long after delivery can I send back the Elm scanner?",
+    "answerable": true,
+    "expected_answer": "34 days",
+    "answers": [
+      "34 days",
+      "thirty-four days",
+      "thirty four days",
+      "34 calendar days",
+      "thirty-four calendar days"
+    ],
+    "gold_doc_ids": [
+      "elm-return_window"
+    ]
+  },
+  {
+    "id": "test-elm-return_fee",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "return_fee",
+    "question": "How much is the processing fee to return the Elm scanner?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-elm-delivery_duration",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "delivery_duration",
+    "question": "How long does standard shipping of the Elm scanner take after dispatch?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-elm-warranty_duration",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "warranty_duration",
+    "question": "How long is the Elm scanner covered by its warranty from purchase?",
+    "answerable": true,
+    "expected_answer": "28 months",
+    "answers": [
+      "28 months",
+      "twenty-eight months",
+      "twenty eight months"
+    ],
+    "gold_doc_ids": [
+      "elm-warranty_duration"
+    ]
+  },
+  {
+    "id": "test-elm-service_city",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "service_city",
+    "question": "In which city is the authorized repair center for the Elm scanner?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-elm-support_weekday",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "support_weekday",
+    "question": "On which weekday is the staffed help desk for the Elm scanner open?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-elm-support_channel",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "support_channel",
+    "question": "Which contact channel should I use to reach support for the Elm scanner?",
+    "answerable": true,
+    "expected_answer": "email",
+    "answers": [
+      "email",
+      "e-mail"
+    ],
+    "gold_doc_ids": [
+      "elm-support_channel"
+    ]
+  },
+  {
+    "id": "test-elm-gift_wrap_fee",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "gift_wrap_fee",
+    "question": "How much does optional gift wrapping cost for one Elm scanner?",
+    "answerable": true,
+    "expected_answer": "$6",
+    "answers": [
+      "$6",
+      "6 dollars",
+      "6 US dollars",
+      "6 USD",
+      "USD 6",
+      "US$6",
+      "six dollars",
+      "$6.00",
+      "$ 6",
+      "6.00 dollars",
+      "6.00 USD",
+      "USD 6.00"
+    ],
+    "gold_doc_ids": [
+      "elm-gift_wrap_fee"
+    ]
+  },
+  {
+    "id": "test-elm-dispatch_city",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "dispatch_city",
+    "question": "From which city are orders for the Elm scanner dispatched?",
+    "answerable": true,
+    "expected_answer": "Cedarvale",
+    "answers": [
+      "Cedarvale"
+    ],
+    "gold_doc_ids": [
+      "elm-dispatch_city"
+    ]
+  },
+  {
+    "id": "test-elm-inspection_interval",
+    "split": "test",
+    "entity": "Elm scanner",
+    "category": "inspection_interval",
+    "question": "How often is a scheduled maintenance inspection required for the Elm scanner?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-fennel-return_window",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "return_window",
+    "question": "What is the return window, measured from delivery, for the Fennel projector?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-fennel-return_fee",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "return_fee",
+    "question": "What processing charge applies when I send the Fennel projector back?",
+    "answerable": true,
+    "expected_answer": "$16",
+    "answers": [
+      "$16",
+      "16 dollars",
+      "16 US dollars",
+      "16 USD",
+      "USD 16",
+      "US$16",
+      "sixteen dollars",
+      "$16.00",
+      "$ 16",
+      "16.00 dollars",
+      "16.00 USD",
+      "USD 16.00"
+    ],
+    "gold_doc_ids": [
+      "fennel-return_fee"
+    ]
+  },
+  {
+    "id": "test-fennel-delivery_duration",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "delivery_duration",
+    "question": "What is the standard delivery time after the Fennel projector leaves the warehouse?",
+    "answerable": true,
+    "expected_answer": "5 business days",
+    "answers": [
+      "5 business days",
+      "five business days"
+    ],
+    "gold_doc_ids": [
+      "fennel-delivery_duration"
+    ]
+  },
+  {
+    "id": "test-fennel-warranty_duration",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "warranty_duration",
+    "question": "What is the warranty period for the Fennel projector?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-fennel-service_city",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "service_city",
+    "question": "Where is the approved repair facility for the Fennel projector located? Give the city.",
+    "answerable": true,
+    "expected_answer": "Birchport",
+    "answers": [
+      "Birchport"
+    ],
+    "gold_doc_ids": [
+      "fennel-service_city"
+    ]
+  },
+  {
+    "id": "test-fennel-support_weekday",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "support_weekday",
+    "question": "What day of the week can I reach staffed support for the Fennel projector?",
+    "answerable": true,
+    "expected_answer": "Saturday",
+    "answers": [
+      "Saturday",
+      "Saturdays"
+    ],
+    "gold_doc_ids": [
+      "fennel-support_weekday"
+    ]
+  },
+  {
+    "id": "test-fennel-support_channel",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "support_channel",
+    "question": "How do customers contact the Fennel projector support team? Give the channel.",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-fennel-gift_wrap_fee",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "gift_wrap_fee",
+    "question": "What is the gift-wrapping price for one Fennel projector?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-fennel-dispatch_city",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "dispatch_city",
+    "question": "In what city is the shipping warehouse for the Fennel projector?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-fennel-inspection_interval",
+    "split": "test",
+    "entity": "Fennel projector",
+    "category": "inspection_interval",
+    "question": "What is the interval between required maintenance inspections of the Fennel projector?",
+    "answerable": true,
+    "expected_answer": "19 months",
+    "answers": [
+      "19 months",
+      "nineteen months"
+    ],
+    "gold_doc_ids": [
+      "fennel-inspection_interval"
+    ]
+  },
+  {
+    "id": "test-grove-return_window",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "return_window",
+    "question": "Within how many days of delivery must the Grove clock be returned?",
+    "answerable": true,
+    "expected_answer": "42 days",
+    "answers": [
+      "42 days",
+      "forty-two days",
+      "forty two days",
+      "42 calendar days",
+      "forty-two calendar days"
+    ],
+    "gold_doc_ids": [
+      "grove-return_window"
+    ]
+  },
+  {
+    "id": "test-grove-return_fee",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "return_fee",
+    "question": "How much does processing a return of the Grove clock cost?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-grove-delivery_duration",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "delivery_duration",
+    "question": "How many business days does standard delivery of the Grove clock take after dispatch?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-grove-warranty_duration",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "warranty_duration",
+    "question": "For how many months after purchase does the Grove clock have warranty coverage?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-grove-service_city",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "service_city",
+    "question": "Which city handles authorized repairs for the Grove clock?",
+    "answerable": true,
+    "expected_answer": "Meadowgate",
+    "answers": [
+      "Meadowgate"
+    ],
+    "gold_doc_ids": [
+      "grove-service_city"
+    ]
+  },
+  {
+    "id": "test-grove-support_weekday",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "support_weekday",
+    "question": "Which day does the Grove clock help desk operate?",
+    "answerable": true,
+    "expected_answer": "Sunday",
+    "answers": [
+      "Sunday",
+      "Sundays"
+    ],
+    "gold_doc_ids": [
+      "grove-support_weekday"
+    ]
+  },
+  {
+    "id": "test-grove-support_channel",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "support_channel",
+    "question": "What communication channel does customer support for the Grove clock use?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-grove-gift_wrap_fee",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "gift_wrap_fee",
+    "question": "How much extra do I pay to have a single Grove clock gift-wrapped?",
+    "answerable": true,
+    "expected_answer": "$7",
+    "answers": [
+      "$7",
+      "7 dollars",
+      "7 US dollars",
+      "7 USD",
+      "USD 7",
+      "US$7",
+      "seven dollars",
+      "$7.00",
+      "$ 7",
+      "7.00 dollars",
+      "7.00 USD",
+      "USD 7.00"
+    ],
+    "gold_doc_ids": [
+      "grove-gift_wrap_fee"
+    ]
+  },
+  {
+    "id": "test-grove-dispatch_city",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "dispatch_city",
+    "question": "Which city does the Grove clock ship from?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-grove-inspection_interval",
+    "split": "test",
+    "entity": "Grove clock",
+    "category": "inspection_interval",
+    "question": "After how many months is each scheduled inspection of the Grove clock due?",
+    "answerable": true,
+    "expected_answer": "21 months",
+    "answers": [
+      "21 months",
+      "twenty-one months",
+      "twenty one months"
+    ],
+    "gold_doc_ids": [
+      "grove-inspection_interval"
+    ]
+  },
+  {
+    "id": "test-hearth-return_window",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "return_window",
+    "question": "How much time after delivery do I have to return the Hearth heater?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-hearth-return_fee",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "return_fee",
+    "question": "What fee is charged for a return of the Hearth heater?",
+    "answerable": true,
+    "expected_answer": "$19",
+    "answers": [
+      "$19",
+      "19 dollars",
+      "19 US dollars",
+      "19 USD",
+      "USD 19",
+      "US$19",
+      "nineteen dollars",
+      "$19.00",
+      "$ 19",
+      "19.00 dollars",
+      "19.00 USD",
+      "USD 19.00"
+    ],
+    "gold_doc_ids": [
+      "hearth-return_fee"
+    ]
+  },
+  {
+    "id": "test-hearth-delivery_duration",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "delivery_duration",
+    "question": "Once dispatched, how long should standard delivery of the Hearth heater take?",
+    "answerable": true,
+    "expected_answer": "10 business days",
+    "answers": [
+      "10 business days",
+      "ten business days"
+    ],
+    "gold_doc_ids": [
+      "hearth-delivery_duration"
+    ]
+  },
+  {
+    "id": "test-hearth-warranty_duration",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "warranty_duration",
+    "question": "What length of warranty comes with the Hearth heater?",
+    "answerable": true,
+    "expected_answer": "32 months",
+    "answers": [
+      "32 months",
+      "thirty-two months",
+      "thirty two months"
+    ],
+    "gold_doc_ids": [
+      "hearth-warranty_duration"
+    ]
+  },
+  {
+    "id": "test-hearth-service_city",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "service_city",
+    "question": "What city contains the Hearth heater's authorized repair center?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-hearth-support_weekday",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "support_weekday",
+    "question": "On what day of the week is the Hearth heater's staffed help desk available?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-hearth-support_channel",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "support_channel",
+    "question": "By which channel can I contact the support team for the Hearth heater?",
+    "answerable": true,
+    "expected_answer": "live chat",
+    "answers": [
+      "live chat",
+      "chat"
+    ],
+    "gold_doc_ids": [
+      "hearth-support_channel"
+    ]
+  },
+  {
+    "id": "test-hearth-gift_wrap_fee",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "gift_wrap_fee",
+    "question": "What fee applies to gift wrapping one Hearth heater?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  },
+  {
+    "id": "test-hearth-dispatch_city",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "dispatch_city",
+    "question": "What is the dispatch warehouse's city for the Hearth heater?",
+    "answerable": true,
+    "expected_answer": "Hazelbay",
+    "answers": [
+      "Hazelbay"
+    ],
+    "gold_doc_ids": [
+      "hearth-dispatch_city"
+    ]
+  },
+  {
+    "id": "test-hearth-inspection_interval",
+    "split": "test",
+    "entity": "Hearth heater",
+    "category": "inspection_interval",
+    "question": "How frequently must the Hearth heater receive its scheduled maintenance inspection?",
+    "answerable": false,
+    "expected_answer": "UNKNOWN",
+    "answers": [],
+    "gold_doc_ids": []
+  }
+]
