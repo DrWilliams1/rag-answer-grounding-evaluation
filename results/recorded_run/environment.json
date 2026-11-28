@@ -1,0 +1,28 @@
+{
+  "execution_environment": {
+    "python": "3.12.14",
+    "system": "Linux",
+    "machine": "x86_64",
+    "packages": {
+      "torch": "2.6.0+cpu",
+      "transformers": "4.57.6",
+      "tokenizers": "0.22.2",
+      "sentencepiece": "0.2.1",
+      "numpy": "2.3.5",
+      "huggingface-hub": "0.36.2"
+    },
+    "device": "cpu",
+    "threads": 4,
+    "accelerator": "CPU",
+    "dtype": "float32",
+    "torch_cuda_version": null,
+    "cublas_workspace_config": ":4096:8"
+  },
+  "sessions": [
+    {
+      "first_job_index": 0,
+      "model_load_seconds": 4.583985698000106,
+      "warmup_seconds": 0.0905377619999399
+    }
+  ]
+}
