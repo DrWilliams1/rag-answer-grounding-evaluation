@@ -1,0 +1,282 @@
+[
+  {
+    "id": "aster-return_window",
+    "title": "Aster kettle — Returns",
+    "entity": "Aster kettle",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Aster kettle. Returns of the Aster kettle are accepted within 18 calendar days after delivery."
+  },
+  {
+    "id": "aster-delivery_duration",
+    "title": "Aster kettle — Delivery",
+    "entity": "Aster kettle",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Aster kettle. Standard delivery of the Aster kettle takes 4 business days after dispatch."
+  },
+  {
+    "id": "aster-warranty_duration",
+    "title": "Aster kettle — Service",
+    "entity": "Aster kettle",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Aster kettle. The Aster kettle has warranty coverage lasting 14 months from purchase."
+  },
+  {
+    "id": "aster-service_city",
+    "title": "Aster kettle — Service",
+    "entity": "Aster kettle",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Aster kettle. The authorized repair center for the Aster kettle is in Copperhaven."
+  },
+  {
+    "id": "aster-support_weekday",
+    "title": "Aster kettle — Support",
+    "entity": "Aster kettle",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Aster kettle. The staffed help desk for the Aster kettle operates on Tuesday only."
+  },
+  {
+    "id": "bramble-return_fee",
+    "title": "Bramble lamp — Returns",
+    "entity": "Bramble lamp",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Bramble lamp. The processing charge for returning the Bramble lamp is $11 in US dollars per return."
+  },
+  {
+    "id": "bramble-support_channel",
+    "title": "Bramble lamp — Support",
+    "entity": "Bramble lamp",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Bramble lamp. Customers contact the Bramble lamp support team through live chat."
+  },
+  {
+    "id": "bramble-gift_wrap_fee",
+    "title": "Bramble lamp — Delivery",
+    "entity": "Bramble lamp",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Bramble lamp. Optional gift wrapping for one Bramble lamp costs $5 in US dollars."
+  },
+  {
+    "id": "bramble-dispatch_city",
+    "title": "Bramble lamp — Delivery",
+    "entity": "Bramble lamp",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Bramble lamp. Orders for the Bramble lamp are dispatched from the warehouse in Oakharbor."
+  },
+  {
+    "id": "bramble-inspection_interval",
+    "title": "Bramble lamp — Service",
+    "entity": "Bramble lamp",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Bramble lamp. The scheduled maintenance inspection for the Bramble lamp is required every 13 months."
+  },
+  {
+    "id": "cinder-return_window",
+    "title": "Cinder speaker — Returns",
+    "entity": "Cinder speaker",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Cinder speaker. Returns of the Cinder speaker are accepted within 26 calendar days after delivery."
+  },
+  {
+    "id": "cinder-delivery_duration",
+    "title": "Cinder speaker — Delivery",
+    "entity": "Cinder speaker",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Cinder speaker. Standard delivery of the Cinder speaker takes 7 business days after dispatch."
+  },
+  {
+    "id": "cinder-support_channel",
+    "title": "Cinder speaker — Support",
+    "entity": "Cinder speaker",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Cinder speaker. Customers contact the Cinder speaker support team through telephone."
+  },
+  {
+    "id": "cinder-gift_wrap_fee",
+    "title": "Cinder speaker — Delivery",
+    "entity": "Cinder speaker",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Cinder speaker. Optional gift wrapping for one Cinder speaker costs $8 in US dollars."
+  },
+  {
+    "id": "cinder-inspection_interval",
+    "title": "Cinder speaker — Service",
+    "entity": "Cinder speaker",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Cinder speaker. The scheduled maintenance inspection for the Cinder speaker is required every 11 months."
+  },
+  {
+    "id": "drift-return_fee",
+    "title": "Drift fan — Returns",
+    "entity": "Drift fan",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Drift fan. The processing charge for returning the Drift fan is $14 in US dollars per return."
+  },
+  {
+    "id": "drift-warranty_duration",
+    "title": "Drift fan — Service",
+    "entity": "Drift fan",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Drift fan. The Drift fan has warranty coverage lasting 22 months from purchase."
+  },
+  {
+    "id": "drift-service_city",
+    "title": "Drift fan — Service",
+    "entity": "Drift fan",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Drift fan. The authorized repair center for the Drift fan is in Mapleford."
+  },
+  {
+    "id": "drift-support_weekday",
+    "title": "Drift fan — Support",
+    "entity": "Drift fan",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Drift fan. The staffed help desk for the Drift fan operates on Wednesday only."
+  },
+  {
+    "id": "drift-dispatch_city",
+    "title": "Drift fan — Delivery",
+    "entity": "Drift fan",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Drift fan. Orders for the Drift fan are dispatched from the warehouse in Pinecross."
+  },
+  {
+    "id": "elm-return_window",
+    "title": "Elm scanner — Returns",
+    "entity": "Elm scanner",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Elm scanner. Returns of the Elm scanner are accepted within 34 calendar days after delivery."
+  },
+  {
+    "id": "elm-warranty_duration",
+    "title": "Elm scanner — Service",
+    "entity": "Elm scanner",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Elm scanner. The Elm scanner has warranty coverage lasting 28 months from purchase."
+  },
+  {
+    "id": "elm-support_channel",
+    "title": "Elm scanner — Support",
+    "entity": "Elm scanner",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Elm scanner. Customers contact the Elm scanner support team through email."
+  },
+  {
+    "id": "elm-gift_wrap_fee",
+    "title": "Elm scanner — Delivery",
+    "entity": "Elm scanner",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Elm scanner. Optional gift wrapping for one Elm scanner costs $6 in US dollars."
+  },
+  {
+    "id": "elm-dispatch_city",
+    "title": "Elm scanner — Delivery",
+    "entity": "Elm scanner",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Elm scanner. Orders for the Elm scanner are dispatched from the warehouse in Cedarvale."
+  },
+  {
+    "id": "fennel-return_fee",
+    "title": "Fennel projector — Returns",
+    "entity": "Fennel projector",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Fennel projector. The processing charge for returning the Fennel projector is $16 in US dollars per return."
+  },
+  {
+    "id": "fennel-delivery_duration",
+    "title": "Fennel projector — Delivery",
+    "entity": "Fennel projector",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Fennel projector. Standard delivery of the Fennel projector takes 5 business days after dispatch."
+  },
+  {
+    "id": "fennel-service_city",
+    "title": "Fennel projector — Service",
+    "entity": "Fennel projector",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Fennel projector. The authorized repair center for the Fennel projector is in Birchport."
+  },
+  {
+    "id": "fennel-support_weekday",
+    "title": "Fennel projector — Support",
+    "entity": "Fennel projector",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Fennel projector. The staffed help desk for the Fennel projector operates on Saturday only."
+  },
+  {
+    "id": "fennel-inspection_interval",
+    "title": "Fennel projector — Service",
+    "entity": "Fennel projector",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Fennel projector. The scheduled maintenance inspection for the Fennel projector is required every 19 months."
+  },
+  {
+    "id": "grove-return_window",
+    "title": "Grove clock — Returns",
+    "entity": "Grove clock",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Grove clock. Returns of the Grove clock are accepted within 42 calendar days after delivery."
+  },
+  {
+    "id": "grove-service_city",
+    "title": "Grove clock — Service",
+    "entity": "Grove clock",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Grove clock. The authorized repair center for the Grove clock is in Meadowgate."
+  },
+  {
+    "id": "grove-support_weekday",
+    "title": "Grove clock — Support",
+    "entity": "Grove clock",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Grove clock. The staffed help desk for the Grove clock operates on Sunday only."
+  },
+  {
+    "id": "grove-gift_wrap_fee",
+    "title": "Grove clock — Delivery",
+    "entity": "Grove clock",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Grove clock. Optional gift wrapping for one Grove clock costs $7 in US dollars."
+  },
+  {
+    "id": "grove-inspection_interval",
+    "title": "Grove clock — Service",
+    "entity": "Grove clock",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Grove clock. The scheduled maintenance inspection for the Grove clock is required every 21 months."
+  },
+  {
+    "id": "hearth-return_fee",
+    "title": "Hearth heater — Returns",
+    "entity": "Hearth heater",
+    "topic": "returns",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Hearth heater. The processing charge for returning the Hearth heater is $19 in US dollars per return."
+  },
+  {
+    "id": "hearth-delivery_duration",
+    "title": "Hearth heater — Delivery",
+    "entity": "Hearth heater",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Hearth heater. Standard delivery of the Hearth heater takes 10 business days after dispatch."
+  },
+  {
+    "id": "hearth-warranty_duration",
+    "title": "Hearth heater — Service",
+    "entity": "Hearth heater",
+    "topic": "service",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Hearth heater. The Hearth heater has warranty coverage lasting 32 months from purchase."
+  },
+  {
+    "id": "hearth-support_channel",
+    "title": "Hearth heater — Support",
+    "entity": "Hearth heater",
+    "topic": "support",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Hearth heater. Customers contact the Hearth heater support team through live chat."
+  },
+  {
+    "id": "hearth-dispatch_city",
+    "title": "Hearth heater — Delivery",
+    "entity": "Hearth heater",
+    "topic": "delivery",
+    "text": "Fictional Harborlight Goods policy. This passage applies only to the Hearth heater. Orders for the Hearth heater are dispatched from the warehouse in Hazelbay."
+  }
+]
