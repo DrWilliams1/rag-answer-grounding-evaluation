@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "execution_method": "Sequential real IPython cell execution in one process; actual stdout, HTML and PNG outputs captured. Jupyter kernel transport was unavailable in this workspace.",
+  "hosted_colab_executed": false,
+  "device": "cpu",
+  "executed_code_cells": 10,
+  "notebook_error_outputs": 0,
+  "notebook_elapsed_seconds": 38.7,
+  "unit_test_count": 8,
+  "unit_test_output": "test_abstention_contract_and_invalid_denominator (test_experiment.ExperimentTests.test_abstention_contract_and_invalid_denominator) ... ok\ntest_bm25_fixed_ties_and_relevance (test_experiment.ExperimentTests.test_bm25_fixed_ties_and_relevance) ... ok\ntest_metrics_keep_different_denominators (test_experiment.ExperimentTests.test_metrics_keep_different_denominators) ... ok\ntest_oracle_has_no_unanswerable_clue_and_preserves_hits (test_experiment.ExperimentTests.test_oracle_has_no_unanswerable_clue_and_preserves_hits) ... ok\ntest_prompt_contains_no_answerability_label (test_experiment.ExperimentTests.test_prompt_contains_no_answerability_label) ... ok\ntest_resume_requires_order_and_fingerprint (test_experiment.ExperimentTests.test_resume_requires_order_and_fingerprint) ... ok\ntest_scoring_preserves_units_negation_and_decimal (test_experiment.ExperimentTests.test_scoring_preserves_units_negation_and_decimal) ... ok\ntest_verifier_detects_byte_tampering_and_rescores_saved_output (test_experiment.ExperimentTests.test_verifier_detects_byte_tampering_and_rescores_saved_output) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.004s\n\nOK\n",
+  "evidence_verification": {
+    "status": "verified",
+    "cases": 80,
+    "predictions": 240,
+    "methods": 3
+  },
+  "data_audit": {
+    "documents": 40,
+    "development_cases": 20,
+    "test_cases": 60,
+    "answerable_test": 30,
+    "unanswerable_test": 30,
+    "test_products": 6,
+    "entity_disjoint_question_splits": true,
+    "shared_question_templates": true
+  },
+  "model_output_tuning": "No benchmark outputs were used to change the model, prompt, aliases, configuration, or test data. Qualitative error inspection occurred after the frozen run."
+}

@@ -1,0 +1,11 @@
+{
+  "experiment": "rag_answer_grounding",
+  "model_id": "google/flan-t5-small",
+  "model_revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "seed": 2026,
+  "top_k": 3,
+  "max_input_tokens": 512,
+  "max_new_tokens": 32,
+  "bootstrap_resamples": 2000,
+  "threads": 4
+}

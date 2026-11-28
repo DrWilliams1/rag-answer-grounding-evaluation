@@ -1,0 +1,6 @@
+# Use Python 3.10+; the notebook runs on CPU or an available GPU.
+# PyTorch is kept from the notebook runtime when already available.
+torch>=2.6,<3
+transformers==4.57.6
+sentencepiece==0.2.1
+matplotlib==3.10.8
